@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ArtLikeUs Sudoku">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="ArtLikeUs Sudoku — nine frames to a contact sheet. A black-and-white sudoku from the celebrity photography studio.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-180.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="style.css?v=1">
+<title>ArtLikeUs Sudoku</title>
+</head>
+<body>
+<div id="app">
+
+  <header class="masthead">
+    <div class="mast-top">
+      <button class="ghost" id="lightBtn" title="Darkroom mode" aria-label="Toggle darkroom mode">◐</button>
+      <div class="issue" id="issueLine">NO. 001</div>
+      <button class="ghost" id="portfolioBtn" title="Portfolio" aria-label="Portfolio">▤</button>
+    </div>
+    <h1 class="wordmark">ArtLikeUs</h1>
+    <div class="kicker"><span>Sudoku</span><i></i><span>The Contact Sheet</span></div>
+  </header>
+
+  <nav class="topnav">
+    <button id="newBtn">New Shoot</button>
+    <button id="dailyBtn">Today's Assignment</button>
+  </nav>
+
+  <section class="statline" id="statline">
+    <div class="stat"><b id="diffLabel">Editorial</b><small>Assignment</small></div>
+    <div class="stat"><b id="timeLabel">0:00</b><small>Exposure</small></div>
+    <div class="stat"><b id="missLabel">0</b><small>Misfires</small></div>
+    <div class="stat"><b id="leftLabel">51</b><small>Frames left</small></div>
+  </section>
+
+  <main class="filmstrip">
+    <div class="perf" aria-hidden="true"></div>
+    <div class="boardbox">
+      <div id="board" class="board" role="grid" aria-label="Sudoku grid"></div>
+      <div id="veil" class="veil" hidden><div><b>Held</b><span>tap to resume the shoot</span></div></div>
+    </div>
+    <div class="perf" aria-hidden="true"></div>
+  </main>
+
+  <section class="pad" id="pad" aria-label="Number pad"></section>
+
+  <section class="tools">
+    <button id="undoBtn"><span>↶</span><small>Undo</small></button>
+    <button id="eraseBtn"><span>⌫</span><small>Erase</small></button>
+    <button id="notesBtn"><span>✎</span><small>Pencil</small></button>
+    <button id="hintBtn"><span>✳</span><small>Assist</small></button>
+    <button id="holdBtn"><span>⏸</span><small>Hold</small></button>
+  </section>
+
+  <footer class="colophon">
+    <div class="rule"></div>
+    <p>ArtLikeUs — nine frames to a contact sheet</p>
+  </footer>
+</div>
+
+<!-- sheets & overlays -->
+<div class="modal" id="sheetModal" hidden><div class="card" id="sheetCard"></div></div>
+<div class="cover" id="coverModal" hidden><div class="cover-inner" id="coverCard"></div></div>
+<div id="toasts" aria-live="polite"></div>
+
+<script src="sudoku.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>

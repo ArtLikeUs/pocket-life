@@ -68,6 +68,14 @@ Your game saves to the device it's played on (browser local storage). The **tran
 
 It's also a backup: paste the code into a note, and you can restore even if the browser data is cleared. (A true auto-syncing login would need the game hosted on a server with accounts — see Option B above to host it; happy to add real accounts if you go that route.)
 
+## Also in this repo: ArtLikeUs Sudoku 🖤
+
+**https://artlikeus.github.io/pocket-life/sudoku/** — a black-and-white sudoku wearing the ArtLikeUs
+name. Nine boxes = nine frames on a contact sheet, so difficulties are assignments (Test Shoot →
+Cover Story), the timer is your exposure, mistakes are misfires, notes are grease pencil, and dark
+mode is the darkroom. There's a daily assignment seeded from the date, so everyone gets the same
+grid. Lives in [`sudoku/`](sudoku/) — see its [README](sudoku/README.md).
+
 ## Files
 
 - `index.html` — shell + profile/login UI
